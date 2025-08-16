@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanlin Packaging — Professional Catalog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* --- General Styles --- */
+:root {
+  --primary-color: #1a237e; /* Deep blue-purple */
+  --secondary-color: #c5cae9; /* Lighter shade for accents */
+  --text-dark: #263238;
+  --text-light: #607d8b;
+  --background-color: #f5f5f5;
+  --card-background: #ffffff;
+}
+body {
+  font-family: 'Lato', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--background-color);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+h2 + p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    color: var(--text-light);
+}
+h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-top: 0;
+}
+p {
+  color: var(--text-light);
+}
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+a:hover {
+  text-decoration: underline;
+}
+.section {
+  padding: 5rem 0;
+}
+.bg-light {
+  background-color: var(--background-color);
+}
+.bg-white {
+    background-color: #fff;
+}
+
+/* --- Header & Hero Section --- */
+.hero {
+  background: linear-gradient(135deg, var(--primary-color), #3949ab);
+  color: white;
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+.hero-content {
+  padding: 2rem;
+}
+.hero-content img {
+  max-width: 150px;
+  margin-bottom: 1.5rem;
+}
+.hero-content h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+.hero-content p {
+  font-size: 1.25rem;
+  margin: 0.5rem 0 0;
+  font-weight: 300;
+  color: #e8eaf6;
+}
+
+/* --- Contact Bar --- */
+.contact-bar {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 0;
+  background-color: var(--card-background);
+  border-bottom: 1px solid #e0e0e0;
+}
+.contact-bar a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    transition: color 0.3s;
+}
+.contact-bar a:hover {
+    color: var(--primary-color);
+}
+.contact-bar img {
+    height: 24px;
+}
+
+/* --- Section Layouts --- */
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* --- Components --- */
+.card {
+  background-color: var(--card-background);
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.card-content {
+  padding: 1.5rem;
+}
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+.icon-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 0;
+}
+.icon-list li {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  text-align: center;
+  transition: all 0.3s;
+}
+.icon-list li:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+    cursor: pointer;
+}
+
+/* --- Image Gallery --- */
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 2rem 0;
+  text-align: center;
+}
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #e8eaf6;
+}
+.footer a {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+    .grid-2, .grid-3, .grid-4 {
+        grid-template-columns: 1fr;
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container hero-content">
+    <img src="imgs/2.jpg" alt="Hanlin Certifications and Logo">
+    <h1>HANLIN PACKAGING</h1>
+    <p>QUALITY GUARANTEE</p>
+  </div>
+</header>
+
+<div class="contact-bar">
+    <a href="https://wa.me/213664470205" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp logo">
+        WhatsApp
+    </a>
+    <a href="tel:+213664470205">
+        <img src="imgs/pc.png" alt="Phone logo">
+        Call
+    </a>
+    <a href="mailto:contact@pharmagate.site">
+        <img src="imgs/email.png" alt="Email logo">
+        Email
+    </a>
+</div>
+
+<main>
+    <section class="section bg-light">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Established in 1995, Jiangsu Hanlin Pharmaceutical Packaging Technology Co., Ltd. (originally Taixing Medical Aluminum Foil Packaging Co., Ltd.) focuses on food and drug packaging materials. We have passed ISO 9001 and ISO 14001 certifications and hold 9 packaging registration certificates from the China Food and Drugs Administration (CFDA).</p>
+            <div class="grid grid-2" style="margin-top: 3rem;">
+                <div class="card">
+                    <img src="imgs/4.jpg" alt="Hanlin Factory Exterior">
+                    <div class="card-content">
+                        <h3>Our Facility</h3>
+                        <p>Located in the Hi-tech Park of Taixing City, Jiangsu Province, our campus covers an area of **30 mu**, with a building area of **14,370 m²** and a **1,600 m² GMP clean workshop**. We have introduced several domestic and foreign advanced, fully automatic, computer-controlled production lines and perfect testing instruments.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/10.jpg" alt="Hanlin Team">
+                    <div class="card-content">
+                        <h3>Our Global Reach</h3>
+                        <p>With a professional technical and innovative management team, we ensure the high reliability of product quality. Our products have been exported to **more than 80 countries**, including Australia, Italy, USA, Germany, UK, France, Canada, and Mexico.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-4" style="margin-top: 2rem;">
+                <div class="gallery-item"><img src="imgs/5.png" alt="Production Facility Interior"></div>
+                <div class="gallery-item"><img src="imgs/6.jpg" alt="Production Line"></div>
+                <div class="gallery-item"><img src="imgs/7.jpg" alt="Clean Room"></div>
+                <div class="gallery-item"><img src="imgs/8.jpg" alt="Quality Control Equipment"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-white">
+        <div class="container">
+            <h2>Packaging Solutions</h2>
+            <ul class="icon-list">
+                <li>Blister Foil</li>
+                <li>Alu Alu Foil</li>
+                <li>Tropical Blister Foil</li>
+                <li>Strip Foil</li>
+                <li>Lidding Foil</li>
+                <li>Laminated Pouch Film Roll</li>
+                <li>Aluminum Foil Laminated Paper</li>
+                <li>Chocolate Foil</li>
+                <li>Suppository Laminated Foil</li>
+                <li>PVC, PVC/PVDC</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2>Product Introduction</h2>
+            <div class="grid grid-2">
+                <div class="card">
+                    <img src="imgs/15.jpg" alt="Blister Foil Product">
+                    <div class="card-content">
+                        <h3>Blister Foil--PTP (OP/AL/HSL)</h3>
+                        <p>Our PTP blister foil has a heat sealing strength of $\ge 9N/15mm$, exceeding the international standard of $7.5N/15mm$. We offer customizable printing, including UV, hologram, and two-sided printing.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/16.jpg" alt="Child-Resistant Blister Foil">
+                    <div class="card-content">
+                        <h3>Child-Resistant Blister Foil--PAPER/AL/HSL</h3>
+                        <p>This new type of PTP foil can increase rupture strength by 35 times and is suitable for heat sealing with PVC, PVDC, and ALU ALU materials. It is widely used in Europe and America to prevent children from taking wrong pills.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/17.jpg" alt="Alu Alu Foil">
+                    <div class="card-content">
+                        <h3>Alu Alu Foil--OPA/AL/PVC</h3>
+                        <p>This is the best composite plate for blocking performance with ultimate protection against water, oxygen, and UV radiation. It's ideal for highly hygroscopic or light-sensitive medicines.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/18.jpg" alt="Tropical Blister Foil">
+                    <div class="card-content">
+                        <h3>Tropical Blister Foil--OPA/AL/HSL</h3>
+                        <p>This foil provides a premium look and superior moisture protection. Our special formula ensures no bubble cracking or edge delamination.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/19.jpg" alt="Pharmaceutical Rigid PVC">
+                    <div class="card-content">
+                        <h3>Pharmaceutical Rigid PVC;PVC/PVDC</h3>
+                        <p>Available in a wide range of colors and thickness, it has high chemical stability, is super-transparent, and has high hardness. It works best on standard blister packing machines.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/20.jpg" alt="Suppository Laminate">
+                    <div class="card-content">
+                        <h3>Suppository Laminated Foil--AL/PE or PET/PE/AL/PE</h3>
+                        <p>The water-preventing ability is 700 times higher than common plastic, providing better protection to suppositories. Our peelable film allows for a 100% clean removal.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/21.jpg" alt="Strip Foil">
+                    <div class="card-content">
+                        <h3>Strip Foil</h3>
+                        <p>We offer three structures of strip foil that are easy to tear and convenient to carry. It heat seals with itself to pack temperature and moisture-sensitive products.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/22.jpg" alt="Laminated Pouch Film Roll">
+                    <div class="card-content">
+                        <h3>Laminated Pouch Film Roll</h3>
+                        <p>This film is featured by high barrier property and good photopathy, making it suitable for automatic packing of food and medical powders, pills, and snacks.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/23.jpg" alt="Aluminum Foil Laminated Paper">
+                    <div class="card-content">
+                        <h3>Aluminum Foil Laminated Paper</h3>
+                        <p>Compared to normal laminated film, this product has better stiffness, barrier property, and formability. It is used for packing granules, powder, and tablets.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/24.jpg" alt="Lidding Foil">
+                    <div class="card-content">
+                        <h3>Lidding Foil</h3>
+                        <p>Lidding foil is for sealing cups, bottles, and coffee capsules. We can well control the heat seal strength for easy-peel or hard-peel lids with good sealing.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="imgs/25.jpg" alt="Chocolate Foil">
+                    <div class="card-content">
+                        <h3>Chocolate Foil</h3>
+                        <p>This foil can be printed with many colors, embossed, or laminated with paper. It easily forms to any shape, making it an ideal packaging material for chocolate and candies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-white">
+        <div class="container">
+            <h2>Certification</h2>
+            <div class="grid grid-3">
+                <div class="gallery-item"><img src="imgs/3.jpg" alt="ISO 9001 and ISO 14001 Certificates"></div>
+                <div class="gallery-item"><img src="imgs/1.jpg" alt="DMF Certificate"></div>
+                </div>
+            <div style="margin-top: 2rem;">
+                <h3 style="text-align: center;">Quality is not a small matter</h3>
+                <p style="text-align: center; max-width: 700px; margin: 0 auto;">We believe packaging quality is patient safety. We strictly control quality, like treading on thin ice, with imported online testing machines, Water Vapor Transmittance Testers, Gas Transmission Rate Testers, and Gas Chromatographs to ensure compliance with high standards.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2>Contact Information</h2>
+            <p style="text-align: center;">For all inquiries and sales, please contact Mr. Zitouni Abdelkader.</p>
+            <div class="grid grid-3" style="margin-top: 3rem;">
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <img style="height: 60px; width: 60px; margin-bottom: 1rem;" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp logo">
+                        <h3>WhatsApp</h3>
+                        <p>Mr. Zitouni: <a href="https://wa.me/213664470205" target="_blank">+213 664 47 02 05</a></p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <img style="height: 60px; width: 60px; margin-bottom: 1rem;" src="imgs/pc.png" alt="Phone logo">
+                        <h3>Phone</h3>
+                        <p>Call us at: <a href="tel:+213664470205">+213 664 47 02 05</a></p>
+                    </div>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="card-content">
+                        <img style="height: 60px; width: 60px; margin-bottom: 1rem;" src="imgs/email.png" alt="Email logo">
+                        <h3>Email</h3>
+                        <p>Send an email to: <a href="mailto:contact@pharmagate.site">contact@pharmagate.site</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; Hanlin Packaging. All Rights Reserved. | <a href="mailto:contact@pharmagate.site">contact@pharmagate.site</a></p>
+</footer>
+
+</body>
+</html>
